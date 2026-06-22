@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission 01</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body class="dark-page">
+
+<div class="video-container">
+
+    <h1>MISSION 01</h1>
+
+    <p class="mission-text">
+        Watch Carefully.
+    </p>
+
+    <video controls class="birthday-video" id="myVideo">
+        <source src="./assests/video.mp4" type="video/mp4">
+    </video>
+
+    <p class="complete" id="completeText">
+        Mission Complete ✓
+    </p>
+
+    <a href="puzzle.html" class="continue-btn" id="continueBtn">
+        CONTINUE
+    </a>
+
+</div>
+
+<script>
+
+let video = document.getElementById("myVideo");
+let complete = document.getElementById("completeText");
+let button = document.getElementById("continueBtn");
+
+complete.style.display = "none";
+button.style.display = "none";
+
+video.onended = function(){
+
+    complete.style.display = "block";
+    button.style.display = "inline-block";
+
+}
+
+</script>
+
+</body>
+</html>
